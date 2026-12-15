@@ -2,7 +2,7 @@
 
 # number = int(input("enter a number: "))
 # print("range:")
-# i=0;
+# i=0
 # while i<number:
 #     print(i)
 #     i+=1
