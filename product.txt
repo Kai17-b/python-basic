@@ -1,0 +1,3 @@
+P01  | iphone 16 pro | 290000
+P02  | Macbook pro ms | 52000
+P03  | chuot logitich | 42000
